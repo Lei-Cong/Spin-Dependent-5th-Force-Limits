@@ -8,6 +8,42 @@ nav_order: 3
 
 ---
 
+### PhD position in molecular spectroscopy and new spin-1 interactions
+
+**Helmholtz Institute Mainz · Gaul Research Group**
+
+**3 years · 65% TV-L E13**
+
+The Gaul Research Group is looking for a motivated candidate to join a three-year PhD project at the Helmholtz Institute Mainz. The project explores how molecular spectroscopy can probe new spin-1 bosons and interactions beyond the Standard Model, with potential implications for the search for dark matter.
+
+The successful candidate will develop new computational methods to investigate these interactions, explore their signatures in molecular spectra, and identify promising molecular systems for future precision experiments. The project combines molecular electronic structure theory, spectroscopy, and fundamental physics, with close collaboration between theory and experiment.
+
+The project is funded by the German Research Foundation (DFG), with Konstantin Gaul as the PI and Dmitry Budker and Lei Cong as co-PIs.
+
+#### We offer
+
+* A fully funded three-year PhD position (65% TV-L E13)
+* The opportunity to join a young, dynamic theory group embedded in the experimental MAM section of the Helmholtz Institute Mainz
+* Close mentoring and individual support in a small research team, with opportunities to develop and pursue your own ideas
+* Close interaction with experimental colleagues in an interdisciplinary research environment
+* Access to on-site high-performance computing facilities and generous funding for international conferences, workshops, and summer schools
+
+#### Your profile
+
+* A Master’s degree in Physics, Chemistry, or a related field
+* An interest in molecular electronic structure theory, molecular spectroscopy, and fundamental physics
+* Motivation to work in an open-minded, interdisciplinary team and collaborate closely with experimental researchers
+
+#### Application
+
+Please send a motivation letter, Master’s degree certificate, Master’s thesis, and a short CV to [konstantin.gaul@uni-mainz.de](mailto:konstantin.gaul@uni-mainz.de).
+
+[Visit the Gaul Research Group website →](https://gaulresearch.com/)
+
+We look forward to receiving your application.
+
+---
+
 ### Wei Ji [Email: wei.ji@pku.edu.cn]
 
 The research group of Dr. Wei Ji is continuously recruiting motivated students and young researchers, including:
