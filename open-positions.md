@@ -8,6 +8,22 @@ nav_order: 3
 
 ---
 
+<style>
+.position-card {
+  margin: 0 0 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #fff;
+  border: 1px solid #dce4ee;
+  border-top: 3px solid #244779;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(20, 43, 75, .07);
+  overflow-wrap: anywhere;
+}
+.position-card > :first-child { margin-top: 0; }
+.position-card > :last-child { margin-bottom: 0; }
+</style>
+
+<article class="position-card" markdown="1">
 ### PhD position in molecular spectroscopy and new spin-1 interactions
 
 **Helmholtz Institute Mainz · Gaul Research Group**
@@ -41,9 +57,9 @@ Please send a motivation letter, Master’s degree certificate, Master’s thesi
 [Visit the Gaul Research Group website →](https://gaulresearch.com/)
 
 We look forward to receiving your application.
+</article>
 
----
-
+<article class="position-card" markdown="1">
 ### Wei Ji [Email: wei.ji@pku.edu.cn]
 
 The research group of Dr. Wei Ji is continuously recruiting motivated students and young researchers, including:
@@ -123,6 +139,9 @@ Please use the following email subject format:
 
 
 
+</article>
+
+<article class="position-card" markdown="1">
 ### Ke Zhang [kezhangvv@bit.edu.cn ]
 
 School of Integrated Circuits and Electronics / Advanced Interdisciplinary Institute
@@ -208,3 +227,4 @@ Interested applicants are invited to send their CV to:
 Please use the following email subject format:
 
 “Application for Master/PhD/Postdoctoral Position + Your Name”
+</article>
