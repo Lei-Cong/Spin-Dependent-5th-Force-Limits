@@ -12,6 +12,10 @@
 ---
 
 
+### Books
+
+- **Laura Baudis, [Introduction to Dark Matter: Evidence, Candidates, and Experimental Searches](https://link.springer.com/book/10.1007/978-3-032-28881-3).** Lecture Notes in Physics 1052 · Open access. An introduction to dark matter evidence, candidates, and detection methods. [Chapter 6: Searches for Axions, Axion-Like Particles and Dark Photons](https://link.springer.com/chapter/10.1007/978-3-032-28881-3_6) is particularly relevant to readers interested in searches complementary to fifth-force experiments.
+
 ### Conference Information
 - 2020 [Seminar on Precision Physics and Fundamental Symmetries](https://indico.cern.ch/category/12183/?utm_source=chatgpt.com)
 - 17.01 to 20.01, 2025, [International Symposium on New Physics Beyond the Standard Model](https://isnp2025.casconf.cn/page/1830408968258850816), Sanya, China
