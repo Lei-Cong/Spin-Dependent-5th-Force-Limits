@@ -196,8 +196,8 @@
       "folder": "nucleon-nucleon"
     },
     {
-      "path": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
-      "label": "3Ramsey_1979_m_abs_np",
+      "path": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
+      "label": "3Ramsey_1979_m_abs_pp",
       "folder": "nucleon-nucleon"
     },
     {
@@ -343,8 +343,8 @@
       "folder": "lepton-nucleon"
     },
     {
-      "path": "Dataset/normalized/gpgp/nucleon-nucleon/Ramsey_1979_m_abs_np.csv",
-      "label": "Ramsey_1979_m_abs_np",
+      "path": "Dataset/normalized/gpgp/nucleon-nucleon/Ramsey_1979_m_abs_pp.csv",
+      "label": "Ramsey_1979_m_abs_pp",
       "folder": "nucleon-nucleon"
     },
     {

@@ -1,11 +1,11 @@
 {
   "api_version": "v1",
-  "id": "gAgA:3ramsey-1979-m-abs-np",
+  "id": "gAgA:3ramsey-1979-m-abs-pp",
   "coupling": "gAgA",
   "label": "Ramsey 1979",
   "display_label": "Ramsey 1979",
   "interaction": "V3",
-  "fermion_pair": "n-p",
+  "fermion_pair": "p-p",
   "confidence_level": null,
   "method": {
     "category": "complementary_experiment",
@@ -42,7 +42,7 @@
   ],
   "distributions": {
     "csv": {
-      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
+      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
       "encoding_format": "text/csv",
       "authoritative": true
     },
@@ -66,7 +66,7 @@
     "subject": "Correction/Question about SDFF dataset"
   },
   "links": {
-    "self": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/api/v1/records/gAgA/3ramsey-1979-m-abs-np.json",
+    "self": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/api/v1/records/gAgA/3ramsey-1979-m-abs-pp.json",
     "explorer": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/explorer-beta.html"
   },
   "dataset_version": "1.0.0",

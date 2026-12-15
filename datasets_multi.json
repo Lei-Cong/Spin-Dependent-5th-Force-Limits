@@ -160,8 +160,8 @@
         "label": "45voronin_2020_m_abs_NN"
       },
       {
-        "path": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
-        "label": "3Ramsey_1979_m_abs_np"
+        "path": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
+        "label": "3Ramsey_1979_m_abs_pp"
       },
       {
         "path": "Dataset/normalized/gAgA/nucleon-nucleon/1aNNastro_m_abs.csv",
@@ -448,8 +448,8 @@
     ],
     "nucleon-nucleon": [
       {
-        "path": "Dataset/normalized/gpgp/nucleon-nucleon/Ramsey_1979_m_abs_np.csv",
-        "label": "Ramsey_1979_m_abs_np"
+        "path": "Dataset/normalized/gpgp/nucleon-nucleon/Ramsey_1979_m_abs_pp.csv",
+        "label": "Ramsey_1979_m_abs_pp"
       },
       {
         "path": "Dataset/normalized/gpgp/nucleon-nucleon/NNastro_m_abs.csv",
@@ -950,8 +950,8 @@
         "label": "45voronin_2020_m_abs_NN"
       },
       {
-        "path": "Dataset/normalized/gVgV/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
-        "label": "3Ramsey_1979_m_abs_np"
+        "path": "Dataset/normalized/gVgV/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
+        "label": "3Ramsey_1979_m_abs_pp"
       },
       {
         "path": "Dataset/normalized/gVgV/nucleon-nucleon/1aNNastro_m_abs.csv",

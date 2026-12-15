@@ -1134,10 +1134,10 @@
     },
     {
       "chart": "nucleon-nucleon",
-      "filename": "3Ramsey_1979_m_abs_np",
-      "data_file": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
+      "filename": "3Ramsey_1979_m_abs_pp",
+      "data_file": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
       "potential": "V3",
-      "fermion_pair": "n-p",
+      "fermion_pair": "p-p",
       "author_year": {
         "surname": "Ramsey",
         "year": "1979"

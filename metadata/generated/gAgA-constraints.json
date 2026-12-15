@@ -1858,13 +1858,13 @@
       }
     },
     {
-      "id": "3ramsey-1979-m-abs-np",
+      "id": "3ramsey-1979-m-abs-pp",
       "label": "Ramsey 1979",
       "display_label": "Ramsey 1979",
-      "data_file": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
+      "data_file": "Dataset/normalized/gAgA/nucleon-nucleon/3Ramsey_1979_m_abs_pp.csv",
       "coupling": "gAgA",
       "potential": "V3",
-      "fermion_pair": "n-p",
+      "fermion_pair": "p-p",
       "confidence_level": "",
       "method": {
         "category": "complementary_experiment",

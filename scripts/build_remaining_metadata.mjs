@@ -114,7 +114,7 @@ function gpgpRecord(entry) {
     [/Fadeev_2022_4/,"fadeev_pseudovector_2022","Fadeev et al. 2022","e-e"],
     [/Ficek_2018/,"ficek_constraints_2018","Ficek et al. 2018","e-pbar"],
     [/Terrano_2015/,"terrano_short-range_2015","Terrano et al. 2015","e-e"],
-    [/Ramsey_1979/,"ramsey_tensor_1979","Ramsey 1979","n-p"],
+    [/Ramsey_1979/,"ramsey_tensor_1979","Ramsey 1979","p-p"],
     [/Ledbetter_2013/,"ledbetter_constraints_2013","Ledbetter et al. 2013","p-N"],
     [/Vasilakis_2009/,"vasilakis_limits_2009","Vasilakis et al. 2009","n-n"],
     [/Kimball_2010/,"jackson_kimball_constraints_2010","Jackson Kimball et al. 2010","n-p"],

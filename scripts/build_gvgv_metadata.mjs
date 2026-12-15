@@ -72,11 +72,11 @@ function pair(filename, dataFile) {
   if (/NNastro/.test(filename)) return "N-N";
   if (/Terrano_2015/.test(filename)) return "e-e";
   if (/Fadeev_2022_2/.test(filename)) return "e-e+";
-  const token = filename.match(/(?:abs_|gVgV_)(ebarpabr|eebar|emubar|epbar|eN|en|ep|ee|nN|pN|NN|nn|np)(?:\s+copy)?$/i)?.[1];
+  const token = filename.match(/(?:abs_|gVgV_)(ebarpabr|eebar|emubar|epbar|eN|en|ep|ee|nN|pN|NN|nn|np|pp)(?:\s+copy)?$/i)?.[1];
   return ({
     ebarpabr: "e+-pbar", eebar: "e-e+", emubar: "e-mu+", epbar: "e-pbar",
     eN: "e-N", en: "e-n", ep: "e-p", ee: "e-e",
-    nN: "n-N", pN: "p-N", NN: "N-N", nn: "n-n", np: "n-p"
+    nN: "n-N", pN: "p-N", NN: "N-N", nn: "n-n", np: "n-p", pp: "p-p"
   })[token] || (dataFile.includes("lepton-lepton") ? "e-e" : "other");
 }
 

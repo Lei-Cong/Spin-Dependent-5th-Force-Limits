@@ -55,7 +55,7 @@ Bold candidate keys are cited within the gAgA section of the review. This file i
 | `2Kimball_2010_m_abs_np.csv` | V2 | n-p | — |
 | `45Clayburn_2023b_m_abs_nN.csv` | V4+5 | n-N | **`clayburn_using_2023`** |
 | `45voronin_2020_m_abs_NN.csv` | V4+5 | N-N | **`voronin_constraint_2020`** |
-| `3Ramsey_1979_m_abs_np.csv` | V3 | n-p | **`ramsey_tensor_1979`** |
+| `3Ramsey_1979_m_abs_pp.csv` | V3 | p-p | **`ramsey_tensor_1979`** |
 | `1aNNastro_m_abs.csv` | astrophysical | N-N | — |
 | `3Ledbetter_2013_m_abs_pN.csv` | V3 | p-N | **`ledbetter_constraints_2013`** |
 | `3Kimball_2010_m_abs_np.csv` | V3 | n-p | — |

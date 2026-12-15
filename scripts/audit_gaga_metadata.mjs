@@ -72,7 +72,7 @@ function pairFromFilename(filename) {
   if (/eeastro/i.test(filename)) return "e-e";
   if (/eNastro/i.test(filename)) return "e-N";
   if (/NNastro/i.test(filename)) return "N-N";
-  const token = filename.match(/(?:abs_|gAgA_)(ebarpabr|eebar|emubar|epbar|emu|eN|en|ep|ee|nN|pN|NN|nn|np)(?:\s+copy)?$/i)?.[1];
+  const token = filename.match(/(?:abs_|gAgA_)(ebarpabr|eebar|emubar|epbar|emu|eN|en|ep|ee|nN|pN|NN|nn|np|pp)(?:\s+copy)?$/i)?.[1];
   return ({
     ebarpabr: "e+-pbar",
     eebar: "e-e+",
@@ -87,7 +87,7 @@ function pairFromFilename(filename) {
     pN: "p-N",
     NN: "N-N",
     nn: "n-n",
-    np: "n-p"
+    np: "n-p", pp: "p-p"
   })[token] || "unresolved";
 }
 

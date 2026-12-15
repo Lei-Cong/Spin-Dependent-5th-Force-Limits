@@ -1,11 +1,11 @@
 {
   "api_version": "v1",
-  "id": "gVgV:3ramsey-1979-m-abs-np",
-  "coupling": "gVgV",
+  "id": "gpgp:ramsey-1979-m-abs-pp",
+  "coupling": "gpgp",
   "label": "Ramsey 1979",
   "display_label": "Ramsey 1979",
   "interaction": "V3",
-  "fermion_pair": "n-p",
+  "fermion_pair": "p-p",
   "confidence_level": null,
   "method": {
     "category": "complementary_experiment",
@@ -14,25 +14,23 @@
     "sensor": ""
   },
   "review_location": {
-    "section": "Vector/Vector interaction gVgV",
-    "figure": "Fig. 12"
+    "section": "Pseudoscalar/Pseudoscalar interaction gpgp",
+    "figure": "Fig. 14"
   },
   "context_note": null,
   "curation": {
-    "status": "confirmed",
+    "status": "curated",
     "evidence": [
-      "filename",
-      "BibTeX record",
-      "citation in RMP gVgV section"
-    ],
-    "note": ""
+      "Fig. 14, RMP review"
+    ]
   },
   "references": [
     {
       "citation_key": "ramsey_tensor_1979",
       "title": "The Tensor Force between Two Protons at Long Range",
+      "authors": "Ramsey, Norman F.",
       "journal": "Phys. Stat. Mech. Its Appl.",
-      "year": "1979",
+      "year": 1979,
       "volume": "96",
       "issue": "1",
       "pages": "285-289",
@@ -42,12 +40,12 @@
   ],
   "distributions": {
     "csv": {
-      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/Dataset/normalized/gVgV/nucleon-nucleon/3Ramsey_1979_m_abs_np.csv",
+      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/Dataset/normalized/gpgp/nucleon-nucleon/Ramsey_1979_m_abs_pp.csv",
       "encoding_format": "text/csv",
       "authoritative": true
     },
     "plot_bundle": {
-      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/data/plot-bundles/gVgV.json",
+      "content_url": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/data/plot-bundles/gpgp.json",
       "encoding_format": "application/json",
       "authoritative": false,
       "description": "Display-optimized representation; use the CSV for full-resolution numerical reuse."
@@ -66,7 +64,7 @@
     "subject": "Correction/Question about SDFF dataset"
   },
   "links": {
-    "self": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/api/v1/records/gVgV/3ramsey-1979-m-abs-np.json",
+    "self": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/api/v1/records/gpgp/ramsey-1979-m-abs-pp.json",
     "explorer": "https://lei-cong.github.io/Spin-Dependent-5th-Force-Limits/explorer-beta.html"
   },
   "dataset_version": "1.0.0",
