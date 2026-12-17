@@ -114,19 +114,6 @@
     "score": 23
   },
   {
-    "title": "Searching for Exotic Interactions between Antimatter",
-    "authors": "Lei Cong, Filip Ficek, Pavel Fadeev, Yevgeny V. Stadnik, Dmitry Budker",
-    "published": "2025-03-10",
-    "summary": "We show that atomic antimatter spectroscopy can be used to search for new bosons that carry spin-dependent exotic forces between antifermions. A comparison of a recent precise measurement of the hyperfine splitting of the $1$S and $2$S electronic levels of antihydrogen and bound-state quantum electrodynamics theory yields the first tests of positron-antiproton exotic interactions, constraining the dimensionless coupling strengths $g_pg_p$, $g_Vg_V$ and $g_Ag_A$, corresponding to the exchange of a pseudoscalar (axionlike), vector, or axial-vector boson, respectively. We also discuss new tests of CPT invariance with exotic spin-dependent and spin-independent interactions involving antimatter....",
-    "link": "https://arxiv.org/abs/2503.07161v1",
-    "tags": [
-      "spin-dependent",
-      "axion",
-      "spectroscopy"
-    ],
-    "score": 23
-  },
-  {
     "title": "Axion Window on New Macroscopic Forces",
     "authors": "Luca Di Luzio, Hector Gisbert, Fabrizio Nesti, Philip Sørensen",
     "published": "2024-07-22",
@@ -138,5 +125,20 @@
       "EDM"
     ],
     "score": 23
+  },
+  {
+    "title": "High-Permeability Magnetic Materials as Transducers of Exotic Fields",
+    "authors": "Yiwei Huang, Chunlong Li, Yu Zhang, Fei Xue",
+    "published": "2026-12-15",
+    "summary": "Exotic fields associated with ultralight dark matter and spin-dependent fifth forces can couple to electron spins and drive magnetization in magnetic materials. We investigate high-permeability magnetic materials as transducers that convert such fields into physical Maxwell magnetic fields. Within a quasistatic linear-response model for spin-dominated materials, we retain the spatial divergence of the effective spin-coupling field and derive the exact magnetic response at the center of a spherical shell driven by a finite-range monopole--dipole interaction. In the high-permeability limit, the signal amplification factor scales as $(3/2)(λ_{\\rm C}/r_a)^2e^{r_a/λ_{\\rm C}}$ for a cavity radius ...",
+    "link": "https://arxiv.org/abs/2612.23521v1",
+    "tags": [
+      "fifth force",
+      "spin-dependent",
+      "axion",
+      "dark matter",
+      "Yukawa"
+    ],
+    "score": 21
   }
 ]
