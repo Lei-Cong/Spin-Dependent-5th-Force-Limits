@@ -45,33 +45,6 @@
     "score": 29
   },
   {
-    "title": "Searching for Exotic Spin-Dependent Interactions with Diamond-Based Vector Magnetometer",
-    "authors": "Aolong Guo, Runqi Kang, Man Jiao, Xing Rong",
-    "published": "2024-02-23",
-    "summary": "We propose a new method to search for exotic spin-spin interactions between electrons and nucleons using a diamond-based vector magnetometer. The vector magnetometer can be constructed from ensembles of nitrogen-vacancy centers along different axes in a diamond. The $^{14}\\mathrm{N} $ nuclear spins of nitrogen-vacancy centers in the same diamond can be polarized through the dynamic nuclear polarization method to serve as spin sources. With the vector magnetometer, the sought-after exotic interactions can be distinguished from the magnetic dipole-dipole interaction. For the axion-mediated interaction $ V_{PP} $, new upper bounds of the coupling $ |g_{P}^{e} g_{P}^{N}| $ are expected within th...",
-    "link": "https://arxiv.org/abs/2402.15042v1",
-    "tags": [
-      "spin-dependent",
-      "axion",
-      "dipole-dipole"
-    ],
-    "score": 29
-  },
-  {
-    "title": "Constraints on exotic spin-dependent interactions between electrons from helium fine-structure spectroscopy",
-    "authors": "Filip Ficek, Derek F. Jackson Kimball, Mikhail Kozlov, Nathan Leefer, Szymon Pustelny, Dmitry Budker",
-    "published": "2016-08-20",
-    "summary": "Agreement between theoretical calculations of atomic structure and spectroscopic measurements is used to constrain possible contribution of exotic spin-dependent interactions between electrons to the energy differences between states in helium-4. In particular, constraints on dipole-dipole interactions associated with the exchange of pseudoscalar bosons (such as axions or axion-like particles, ALPs) with masses $10^{-2}~{\\rm eV} \\lesssim m \\lesssim 10^{4}~{\\rm eV}$ are improved by a factor of $\\sim 100$. The first atomic-scale constraints on several exotic velocity-dependent dipole-dipole interactions are established as well....",
-    "link": "https://arxiv.org/abs/1608.05779v2",
-    "tags": [
-      "spin-dependent",
-      "axion",
-      "dipole-dipole",
-      "spectroscopy"
-    ],
-    "score": 28
-  },
-  {
     "title": "Searches for exotic spin-dependent interactions with spin sensors",
     "authors": "Min Jiang, Haowen Su, Yifan Chen, Man Jiao, Ying Huang, Yuanhong Wang, Xing Rong, Xinhua Peng, Jiangfeng Du",
     "published": "2024-12-04",
@@ -84,19 +57,6 @@
       "EDM"
     ],
     "score": 25
-  },
-  {
-    "title": "Exploring Exotic Spin-Dependent Interactions Beyond the Standard Model: Theoretical Foundations and Experimental Investigations",
-    "authors": "L. Y. Wu, H. Yan",
-    "published": "2026-06-11",
-    "summary": "New interactions mediated by novel particles propose solutions to several important questions in modern physics. Axions serve as examples of such particles; they are lightweight and interact weakly with ordinary matter. This category of particles, including those similar to axions-termed Axion-Like Particles (ALPs)-arises from diverse theoretical frameworks, such as the Peccei-Quinn mechanism addressing the strong CP problem, string theory, and spontaneous supersymmetry breaking. Given their light mass and weak coupling, ALPs are also possible candidates for cold dark matter. Introducing these new interactions mediated by novel particles not only tackles several challenges in modern physics ...",
-    "link": "https://arxiv.org/abs/2606.13318v1",
-    "tags": [
-      "spin-dependent",
-      "axion",
-      "dark matter"
-    ],
-    "score": 23
   },
   {
     "title": "Response of Comagnetometer to Exotic Spin-Dependent Couplings",
@@ -138,5 +98,44 @@
       "EDM"
     ],
     "score": 23
+  },
+  {
+    "title": "Equivalence Principle tests, Equivalence theorems and New long-range forces",
+    "authors": "Pierre Fayet",
+    "published": "2001-11-22",
+    "summary": "We discuss the possible existence of new long-range forces mediated by spin-1 or spin-0 particles. By adding their effects to those of gravity, they could lead to apparent violations of the Equivalence Principle. While the vector part in the couplings of a new spin-1 U boson involves, in general, a combination of the B and L currents, there may also be, in addition, an axial part as well. If the new force has a finite range λ, its intensity is proportional to 1/(λ^2 F^2), F being the extra U(1) symmetry-breaking scale. Quite surprisingly, particle physics experiments can provide constraints on such a new force, even if it is extremely weak, the corresponding gauge coupling being extremely sm...",
+    "link": "https://arxiv.org/abs/hep-ph/0111282v1",
+    "tags": [
+      "fifth force",
+      "spin-dependent",
+      "axion"
+    ],
+    "score": 19
+  },
+  {
+    "title": "Self-interaction effects on the Kerr black hole superradiance and their observational implications",
+    "authors": "Ning Xie, Fa Peng Huang",
+    "published": "2025-03-13",
+    "summary": "Through the black hole (BH) superradiance, ultralight bosons can form dense clouds around rotating Kerr BHs. Certain ultralight bosons, such as axions and axion-like particles (promising dark matter candidates), naturally possess self-interactions, and thus may significantly modify the dynamics of the superradiance process. Previous studies on the detection or constraint of ultralight bosons through superradiance have usually neglected the self-interaction effects of bosons. In this work, we investigate the formation and evolution of self-interacting boson clouds in the full Kerr spacetime during BH superradiance. Using numerical methods, we compute the superradiant growth rate of boson clou...",
+    "link": "https://arxiv.org/abs/2503.10347v2",
+    "tags": [
+      "axion",
+      "dark matter",
+      "spectroscopy"
+    ],
+    "score": 18
+  },
+  {
+    "title": "An atomic probe of dark matter differential interactions with elementary particles",
+    "authors": "Yossi Rosenzweig, Yevgeny Kats, Menachem Givon, Yonathan Japha, Ron Folman",
+    "published": "2023-12-10",
+    "summary": "Searching for physics beyond the Standard Model is one of the main tasks of experimental physics. Candidates for dark matter include axion-like ultralight bosonic particles. Comagnetometers form ultra-high sensitivity probes for such particles and any exotic field that interacts with the spin of an atom. Here, we propose a multi-atom-species probe that enables not only to discover such fields and measure their spectrum but also to determine the ratios of their coupling strengths to sub-atomic elementary particles, electrons, neutrons and protons. We further show that the multi-faceted capabilities of this probe may be demonstrated with synthetic exotic fields generated by a combination of re...",
+    "link": "https://arxiv.org/abs/2312.05894v2",
+    "tags": [
+      "axion",
+      "dark matter",
+      "comagnetometer"
+    ],
+    "score": 18
   }
 ]
